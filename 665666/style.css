@@ -1,0 +1,519 @@
+/* --- 重置與基礎設定 --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background-color: #f1ede4;
+    color: #331b16;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* --- Header --- */
+.header {
+    background-color: #f1ede4;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-desktop ul {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-desktop a {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: #331b16;
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 600px;
+    background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1440&fit=crop') center/cover no-repeat;
+    position: relative;
+    margin-bottom: 60px;
+    border-radius: 28px; /* 調整數值以符合設計 */
+    overflow: hidden;    /* 確保背景或內部元素被裁切成圓角 */
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    border-radius: 28px;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-white {
+    background: #fff;
+    color: #331b16;
+}
+
+.btn-gray {
+    background: #e0e0e0;
+    color: #331b16;
+    padding: 8px 25px;
+    display: inline-block;
+    width: 100px;            /* 取消固定寬度 */
+    padding: 8px 18px;      /* 可調整內距 */
+    white-space: nowrap;    /* 防止換行造成寬度增加 */
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* --- Featured Grid --- */
+.featured {
+    margin-bottom: 80px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: end; /* 將 grid 中的項目垂直靠下 */
+}
+
+.featured-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* 內容向底部靠攏 */
+    min-height: 320px; /* 視設計調整高度，讓靠下效果一致 */
+    padding: 1rem;
+}
+
+.featured-item h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #331b16;
+    display: inline-block;
+}
+
+.featured-item p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.img-wrapper {
+    margin-top: 1rem;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* --- About Section --- */
+.about {
+    background-color: #e5dfd3;
+    padding: 80px 0;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.about-content h3 {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.about-imgs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.about-imgs img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-content p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* --- Reviews Section --- */
+.reviews {
+    margin-bottom: 80px;
+}
+
+.reviews-flex {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 0.5fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.review-img-main img {
+    border-radius: 10px;
+}
+
+.review-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* 按鈕置底 */
+    gap: 12px;
+    align-items: stretch;           /* 內容寬度預設填滿欄位 */
+    text-align: left;               /* 文字靠左 */
+    padding: 8px 0;
+}
+
+.review-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.review-content p {
+    line-height: 1.6;
+    color: #3c3c3c;
+}
+
+.stars {
+    color: #f4a261;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+/* social icons 固定尺寸（img/11.png 25x25, img/12.png 21x21, img/13.png 20x20） */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start; /* 靠左 */
+    margin-top: 6px;
+}
+
+.social-icons img {
+    object-fit: contain;
+    display: inline-block;
+}
+
+/* 指定每個 icon 的實際尺寸（依照在 HTML 的順序） */
+.social-icons img:nth-child(1) { width: 25px; height: 25px; } /* img/11.png */
+.social-icons img:nth-child(2) { width: 21px; height: 21px; } /* img/12.png */
+.social-icons img:nth-child(3) { width: 20px; height: 20px; } /* img/13.png */
+
+.review-side-imgs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review-side-imgs img {
+    border-radius: 10px;
+}
+
+/* --- Locations Section --- */
+.locations {
+    position: relative;
+    margin-bottom: 80px;
+    padding: 40px 0;
+}
+
+.locations::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 460px; /* 固定高度 */
+    background-image: url('img/14.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.7;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* 使內容與卡片位於偽元素之上 */
+.locations .container,
+.locations-grid {
+    position: relative;
+    z-index: 1;
+}
+
+/* 強制移除每張 card 的背景圖，改為半透明底色 */
+.location-card {
+    background-image: none !important;
+    background-color: rgba(0,0,0,0.55); /* 如不需半透明可改為透明或其他色值 */
+    background-size: initial;
+    background-position: initial;
+    padding: 50px 15px; /* 新增：上下30px，左右15px */
+}
+
+/* 若希望卡片有半透明遮罩，可啟用下列規則；不需要則刪除或註解 */
+.location-card::before {
+    display: none; /* 若之前有遮罩需一併移除 */
+}
+
+.location-card .card-inner {
+    position: relative;
+    z-index: 2; /* 內容在遮罩與卡片背景之上 */
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* 卡片內文字改為白色 */
+.location-card .card-inner,
+.location-card .card-inner * {
+    color: #fff !important;
+}
+
+/* Locations：四張卡片橫排（桌面）並於窄螢幕自動改列 */
+.locations .locations-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 四欄橫排 */
+    gap: 28px;               /* 卡片間距，可依設計調整 */
+    align-items: start;
+    align-content: start;
+}
+
+/* 確保每張 card 佔滿欄位寬度 */
+.locations .location-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 固定 Locations 卡片高度為 368px */
+.locations .location-card {
+    height: 368px;
+    min-height: 368px;
+    max-height: 368px;
+    overflow: hidden;
+}
+
+/* 讓卡片內文字垂直置中 */
+.locations .location-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.location-card .card-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* 垂直置中 */
+    align-items: center;     /* 水平置中，若要靠左改為 flex-start */
+    padding: 0 20px;         /* 保留左右內距，上下由置中控制 */
+}
+
+/* 響應式：平板改兩欄、手機一欄 */
+@media (max-width: 1024px) {
+    .locations .locations-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+@media (max-width: 600px) {
+    .locations .locations-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+
+/* --- Footer --- */
+.footer {
+    padding: 60px 0 20px;
+    border-top: 1px solid #d1c9bd;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-column h5 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* back-to-top 樣式 */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #fff;
+    color: #331b16;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    cursor: pointer;
+    z-index: 9999;
+    font-weight: 700;
+}
+
+.copyright {
+    text-align: center;
+    height: 90px;
+    background-color: #331b16;
+    color: #fff;
+    padding: 15px 0;
+    font-size: 12px;
+}
+
+/* --- 響應式佈局 --- */
+
+/* Tablet (iPad Pro 11 - 834px) */
+@media (max-width: 834px) {
+    .container { padding: 0 20px; }
+
+    .nav-desktop { display: none; }
+    .hamburger { display: flex; }
+
+    .hero-text h1 { font-size: 24px; }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+    .img-wrapper img { height: 300px; }
+
+    .about-imgs {
+        flex-wrap: wrap;
+    }
+    .about-imgs img { width: 45%; height: 200px; }
+
+    .reviews-flex {
+        grid-template-columns: 1fr;
+    }
+    .review-side-imgs {
+        flex-direction: row;
+    }
+    .review-side-imgs img { width: 48%; }
+
+    .locations-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile (iPhone 16 Pro Max - 440px) */
+@media (max-width: 440px) {
+    .hero { height: 400px; }
+    .hero-text h1 { font-size: 20px; }
+    .hero-btns { flex-direction: column; align-items: center; }
+
+    .about-imgs img { width: 100%; }
+
+    .review-side-imgs { display: none; }
+
+    .locations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+/* 若瀏覽器支援，啟用全域平滑捲動 */
+html {
+    scroll-behavior: smooth;
+}
